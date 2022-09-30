@@ -9,7 +9,7 @@
   - Dart
 - Interpreted (scripting) lanquages 
   - Lua
-  - Python
+  - [Python](programmingLanguages/python)
   - Julia
   - bash
   - zsh
